@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day-4</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-slate-100 flex items-center justify-center p-6">
+    <div class="w-full max-w-3xl bg-white rounded-2xl shadow-xl p-8">
+
+        <div class="text-center mb-8">
+            <h1 class="text-3xl font-bold text-slate-800">
+                Employee Bonus Calculator
+            </h1>
+            <p class="mt-8 text-slate-500">Calculate bonuses for high-earning employees
+            </p>
+        </div>
+
+        <div class="flex justify-center mb-8">
+            <button id="calculateBtn"
+                class="px-6 py-3 font-semibold rounded-lg hover:bg-blue-700 active:scale-95 transition duration-200 shadow">Calculate
+                Bonuses
+            </button>
+
+        </div>
+
+
+        <div class="border border-slate-200 rounded-xl overflow-hidden">
+            <div class="bg-slate-800 px-5 py-4">
+                <h2 class="text-xl font-semibold text-white"> Bonus Details</h2>
+            </div>
+
+            <div class=" p-5 space-y-3" id="employeeList">
+
+            </div>
+
+
+            <div id="totalBonus"
+                class="border-t border-slate-200 bg-slate-50 px-5 py-4 text-lg font-bold text-slate-800">
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
