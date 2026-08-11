@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day-3 | User Profile Manager</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-slate-100 flex items-center justify-center p-6">
+
+    <div class="w-full max-w-2xl bg-white rounded-2xl shadow-xl p-8">
+
+        <!-- Heading -->
+        <div class="text-center mb-8">
+            <h1 class="text-3xl font-bold text-slate-800">
+                User Profile Manager
+            </h1>
+
+            <p class="text-slate-500 mt-2">
+                Manage users using JavaScript DOM, BOM and Array methods
+            </p>
+        </div>
+
+
+        <!-- Buttons -->
+        <div class="flex flex-wrap justify-center gap-4 mb-8">
+
+            <button id="addUserBtn" class="px-5 py-3 bg-blue-600 text-white font-semibold rounded-lg
+                       hover:bg-blue-700 active:scale-95 transition duration-200 shadow">
+                + Add User
+            </button>
+
+            <button id="showUserBtn" class="px-5 py-3 bg-green-600 text-white font-semibold rounded-lg
+                       hover:bg-green-700 active:scale-95 transition duration-200 shadow">
+                Show Users
+            </button>
+
+            <button id="clearUserBtn" class="px-5 py-3 bg-red-600 text-white font-semibold rounded-lg
+                       hover:bg-red-700 active:scale-95 transition duration-200 shadow">
+                Clear Users
+            </button>
+
+        </div>
+
+
+        <!-- Users Section -->
+        <div class="border border-slate-200 rounded-xl overflow-hidden">
+
+            <div class="bg-slate-800 px-5 py-4">
+                <h2 class="text-xl font-semibold text-white">
+                    Users
+                </h2>
+            </div>
+
+            <div id="userList" class="p-5 min-h-[120px] text-slate-700 space-y-2">
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
